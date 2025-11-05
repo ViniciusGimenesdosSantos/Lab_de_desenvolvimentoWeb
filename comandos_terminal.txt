@@ -1,0 +1,35 @@
+//instala o package.json
+npm init -y
+
+//instala o websocket
+npm install ws
+ 
+//instala o mongoose, o express e o cors(comunicação com o front)
+npm install express mongoose cors
+
+//instala o nodemon(roda o projeto dnv sozinho)
+npm install --save-dev nodemon
+
+//
+npm install express cors dotenv jsonwebtoken argon2 multer prisma
+
+//
+npm install -D typescript @types/node @types/express @types/cors @types/jsonwebtoken @types/multer ts-node-dev nodemon
+
+//
+npx tsc --init
+
+//
+npx prisma init
+
+//cria a pasta Frontend e instala o vite (escolha react, depois typescript + react compiler)
+npm create vite@latest Frontend 
+
+//
+npm install -D tailwindcss@3.2.7 postcss
+
+//
+npx tailwindcss init -p
+
+//
+npm install axios react-router-dom
